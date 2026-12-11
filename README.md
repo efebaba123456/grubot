@@ -1,6 +1,6 @@
 # Vector AI
 
-**Latest version: v1.5.28** · [Release notes](https://github.com/BoxAI-app/vectorai/releases/latest) · [Landing page](https://vectorai-4pd9x92r94h.qoder.website/)
+**Latest version: v1.5.29** · [Release notes](https://github.com/efebaba123456/vectorai/releases/latest) · [Landing page](https://vectorai-4pd9x92r94h.qoder.website/)
 
 Windows PC only — there is no phone, tablet or browser version. Everything runs on your own PC with [Ollama](https://ollama.com) and the `qwen3.5:9b` model. Sign-in is an account on this PC: your name, an email and a password kept only as a salted scrypt hash in your own app data. No server, no API key, and your chats and files never leave the PC.
 
@@ -8,7 +8,7 @@ Windows PC only — there is no phone, tablet or browser version. Everything run
 
 | File | Size | What it is |
 |---|---|---|
-| [VectorAI.exe](https://github.com/BoxAI-app/vectorai/releases/latest/download/VectorAI.exe) | 106 MB | **For Windows** - the agent: chat, real file editing, terminal commands you approve, web search, image reading, live HTML preview. |
+| [VectorAI.exe](https://github.com/efebaba123456/vectorai/releases/latest/download/VectorAI.exe) | 106 MB | **For Windows** - the agent: chat, real file editing, terminal commands you approve, web search, image reading, live HTML preview. |
 
 ## First run
 
