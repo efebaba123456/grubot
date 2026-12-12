@@ -1,6 +1,6 @@
 # Vector AI
 
-**Latest version: v1.6.0** · [Release notes](https://github.com/efebaba123456/vectorai/releases/latest) · [Landing page](https://vectorai-4pd9x92r94h.qoder.website/)
+**Latest version: v1.6.1** · [Release notes](https://github.com/efebaba123456/vectorai/releases/latest) · [Landing page](https://vectorai-4pd9x92r94h.qoder.website/)
 
 **Vector AI** for Windows is the agent that does the work. Run `VectorAI-Setup-<version>.exe` once and Vector AI is installed as a normal app: Start menu entry, desktop shortcut, and a line under Settings > Apps so you can change or remove it later. Everything runs on your own PC with [Ollama](https://ollama.com) and the `qwen3.5:9b` model. Sign-in is an account on this PC: your name, an email and a password kept only as a salted scrypt hash in your own app data. No server, no API key, and your chats and files never leave the PC.
 
@@ -8,7 +8,7 @@
 
 | File | Size | What it is |
 |---|---|---|
-| [VectorAI-Setup-1.6.0.exe](https://github.com/efebaba123456/vectorai/releases/latest/download/VectorAI-Setup-1.6.0.exe) | 116 MB | **For Windows** - the installer: chat, voice messages, live voice conversation, real file editing, terminal commands you approve, web search, image reading, live HTML preview. |
+| [VectorAI-Setup-1.6.1.exe](https://github.com/efebaba123456/vectorai/releases/latest/download/VectorAI-Setup-1.6.1.exe) | 116 MB | **For Windows** - the installer: chat, voice messages, live voice conversation, real file editing, terminal commands you approve, web search, image reading, live HTML preview. |
 
 ## First run
 
