@@ -1,6 +1,6 @@
 # Vector AI
 
-**Latest version: v1.5.35** · [Release notes](https://github.com/efebaba123456/vectorai/releases/latest) · [Landing page](https://vectorai-4pd9x92r94h.qoder.website/)
+**Latest version: v1.5.37** · [Release notes](https://github.com/efebaba123456/vectorai/releases/latest) · [Landing page](https://vectorai-4pd9x92r94h.qoder.website/)
 
 **VectorAI.exe** for Windows is the agent that does the work. Everything runs on your own PC with [Ollama](https://ollama.com) and the `qwen3.5:9b` model. Sign-in is an account on this PC: your name, an email and a password kept only as a salted scrypt hash in your own app data. No server, no API key, and your chats and files never leave the PC.
 
@@ -25,6 +25,7 @@
 - Terminal calls read like a console: the command is echoed with `$`, a non-zero exit turns the block red, and the header shows the exit code and how long it took.
 - Every edit shows a real diff with old and new line numbers, a file name header and collapsed unchanged runs.
 - The sidebar collapses to an icon rail, and the command palette (`Ctrl K`) also finds your chats by name.
+- Optional Canva connection: put your own Canva app ID and secret in settings, approve the sign-in, and the agent creates designs, uploads your images into them and exports HTML, PNG, PDF or PPTX back into your working folder. The secret and the tokens are sealed with Windows per-user storage before they touch disk.
 
 ## Keyboard
 
