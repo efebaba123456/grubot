@@ -1,6 +1,6 @@
 # Vector AI
 
-**Latest version: v1.6.3** · [Release notes](https://github.com/efebaba123456/vectorai/releases/latest) · [Landing page](https://vectorai-4pd9x92r94h.qoder.website/)
+**Latest version: v1.6.4** · [Release notes](https://github.com/efebaba123456/vectorai/releases/latest) · [Landing page](https://vectorai-4pd9x92r94h.qoder.website/)
 
 **Vector AI** for Windows is the agent that does the work. Run `VectorAI-Setup-<version>.exe` once and Vector AI is installed as a normal app: Start menu entry, desktop shortcut, and a line under Settings > Apps so you can change or remove it later. Everything runs on your own PC with [Ollama](https://ollama.com) and the `qwen3.5:9b` model. Sign-in is an account on this PC: your name, an email and a password kept only as a salted scrypt hash in your own app data. No server, no API key, and your chats and files never leave the PC.
 
@@ -8,7 +8,7 @@
 
 | File | Size | What it is |
 |---|---|---|
-| [VectorAI-Setup-1.6.3.exe](https://github.com/efebaba123456/vectorai/releases/latest/download/VectorAI-Setup-1.6.3.exe) | 116 MB | **For Windows** - the installer: chat, voice messages, live voice conversation, real file editing, terminal commands you approve, web search, image reading, live HTML preview. |
+| [VectorAI-Setup-1.6.4.exe](https://github.com/efebaba123456/vectorai/releases/latest/download/VectorAI-Setup-1.6.4.exe) | 116 MB | **For Windows** - the installer: chat, voice messages, live voice conversation, real file editing, terminal commands you approve, web search, image reading, live HTML preview. |
 
 ## First run
 
@@ -29,6 +29,7 @@
 - Voice messages: hold the microphone and talk, the bubble keeps the recording with a waveform, length and playback, and the agent reads the transcript. The recording and the transcript stay on your PC.
 - Live voice mode: a full-screen call with an orb that shows Listening, Thinking and Speaking, captions while it talks, tap-to-interrupt and a mute button. It uses the same local model, so nothing is sent anywhere.
 - Aggressive mode: switch it on in Settings > Tone or from the command palette and the answers get blunt, impatient and sarcastic, the voice talks 25% faster, and English answers swear. Turkish answers stay clean, and a slur about who someone is gets deleted before it reaches the screen or the speaker - it shows up as "…" instead.
+- The voice speaks as a man by default: Settings > Voice opens on "Deep male", which asks the local model for its male voice - measured about an octave lower than the female one (103 Hz vs 192 Hz). "Natural" hands the choice back to the list above it, and on Windows voices the same button looks for a male system voice.
 
 ## Keyboard
 
