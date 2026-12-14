@@ -1,6 +1,6 @@
 # Vector AI
 
-**Latest version: v1.6.14** · [Release notes](https://github.com/efebaba123456/vectorai/releases/latest) · [Landing page](https://vectorai-4pd9x92r94h.qoder.website/)
+**Latest version: v1.6.15** · [Release notes](https://github.com/efebaba123456/vectorai/releases/latest) · [Landing page](https://vectorai-4pd9x92r94h.qoder.website/)
 
 **Vector AI** for Windows is the agent that does the work. Run `VectorAI-Setup-<version>.exe` once and Vector AI is installed as a normal app: Start menu entry, desktop shortcut, and a line under Settings > Apps so you can change or remove it later. Everything runs on your own PC with [Ollama](https://ollama.com) and the `qwen3.5:9b` model. Sign-in is an account on this PC: your name, an email and a password kept only as a salted scrypt hash in your own app data. No server, no API key, and your chats and files never leave the PC.
 
@@ -8,13 +8,13 @@
 
 | File | Size | What it is |
 |---|---|---|
-| [VectorAI-Setup-1.6.14.exe](https://github.com/efebaba123456/vectorai/releases/latest/download/VectorAI-Setup-1.6.14.exe) | 116 MB | **For Windows** - the installer: chat, voice messages, live voice conversation, real file editing, terminal commands you approve, web search, image reading, live HTML preview. |
+| [VectorAI-Setup-1.6.15.exe](https://github.com/efebaba123456/vectorai/releases/latest/download/VectorAI-Setup-1.6.15.exe) | 116 MB | **For Windows** - the installer: chat, voice messages, live voice conversation, real file editing, terminal commands you approve, web search, image reading, live HTML preview. |
 
 ## First run
 
 1. Install [Ollama](https://ollama.com/download) - Vector AI starts it if it is installed and offers to download it if it is not.
-2. Run the setup file, then open **Vector AI** from the Start menu. Create your account once: name, email and a password. Tick Remember me and you will not have to sign in again.
-3. It goes straight into a chat. The left panel groups your chats by date and has a search box; the gear at the bottom holds your name, password change, sign-out, the working folder, the models and your voice settings.
+2. Run the setup file, then open **Vector AI** from the Start menu. The first launch shows the website link, then you create an account with an email and a password, or use **Continue with Google** after pasting your own Google OAuth client ID in Settings > Account. Tick Remember me and you will not have to sign in again.
+3. It opens as an IDE: chats on the left, the code editor and the terminal/preview dock in the middle, the file explorer on the right. Every pane closes and reopens from the view bar, and the choice is remembered.
 4. Chats can be renamed, pinned, moved up or deleted from the `...` menu on each row.
 5. The bar under the input picks the answer style: Auto, Thinking or Fast. The microphone records a voice message, and the call button opens a hands-free conversation. The strip above it lists every file the agent touched with +/− counts.
 
@@ -23,6 +23,8 @@
 - A full IDE window: the chat on the left, a tabbed code editor with **Ctrl S** to save in the middle, the file explorer on the right, and a dock under the editor holding the terminal and the live HTML preview.
 - Every pane opens and closes from the view bar (Chat, Explorer, Terminal, Preview) and the choice is remembered across restarts.
 - Near-black canvas, big bold type, a red accent and a monospace editor font.
+- Two themes: Dark is a warm charcoal with a terracotta accent, Light is a clean white with black controls. Switch them in Settings > Appearance or with the half-moon button.
+- Settings is a wide two-column page: Account, Access, Appearance, Models, Voice and Data on the left, the controls on the right.
 - The agent has full access to the PC: every path, absolute paths and ".." included, with Full access as the default so commands run without a per-step click.
 - A status bar along the bottom: working folder, files changed, steps and time for the current run, how full the model window is, response mode, model, voice status and how many models are ready.
 - Code blocks carry a language label, line numbers and light syntax colouring for comments, strings, numbers, keywords and calls.
