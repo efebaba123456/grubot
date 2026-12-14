@@ -1,6 +1,6 @@
 # Vector AI
 
-**Latest version: v1.6.13** · [Release notes](https://github.com/efebaba123456/vectorai/releases/latest) · [Landing page](https://vectorai-4pd9x92r94h.qoder.website/)
+**Latest version: v1.6.14** · [Release notes](https://github.com/efebaba123456/vectorai/releases/latest) · [Landing page](https://vectorai-4pd9x92r94h.qoder.website/)
 
 **Vector AI** for Windows is the agent that does the work. Run `VectorAI-Setup-<version>.exe` once and Vector AI is installed as a normal app: Start menu entry, desktop shortcut, and a line under Settings > Apps so you can change or remove it later. Everything runs on your own PC with [Ollama](https://ollama.com) and the `qwen3.5:9b` model. Sign-in is an account on this PC: your name, an email and a password kept only as a salted scrypt hash in your own app data. No server, no API key, and your chats and files never leave the PC.
 
@@ -8,7 +8,7 @@
 
 | File | Size | What it is |
 |---|---|---|
-| [VectorAI-Setup-1.6.13.exe](https://github.com/efebaba123456/vectorai/releases/latest/download/VectorAI-Setup-1.6.13.exe) | 116 MB | **For Windows** - the installer: chat, voice messages, live voice conversation, real file editing, terminal commands you approve, web search, image reading, live HTML preview. |
+| [VectorAI-Setup-1.6.14.exe](https://github.com/efebaba123456/vectorai/releases/latest/download/VectorAI-Setup-1.6.14.exe) | 116 MB | **For Windows** - the installer: chat, voice messages, live voice conversation, real file editing, terminal commands you approve, web search, image reading, live HTML preview. |
 
 ## First run
 
@@ -20,7 +20,8 @@
 
 ## Interface
 
-- A full IDE window: an explorer tree of the working folder, a tabbed code editor with **Ctrl S** to save, a terminal that runs commands right in the workspace, and the AI chat docked beside them.
+- A full IDE window: the chat on the left, a tabbed code editor with **Ctrl S** to save in the middle, the file explorer on the right, and a dock under the editor holding the terminal and the live HTML preview.
+- Every pane opens and closes from the view bar (Chat, Explorer, Terminal, Preview) and the choice is remembered across restarts.
 - Near-black canvas, big bold type, a red accent and a monospace editor font.
 - The agent has full access to the PC: every path, absolute paths and ".." included, with Full access as the default so commands run without a per-step click.
 - A status bar along the bottom: working folder, files changed, steps and time for the current run, how full the model window is, response mode, model, voice status and how many models are ready.
