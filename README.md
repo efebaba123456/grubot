@@ -1,6 +1,6 @@
 # GruBot
 
-**Latest version: v1.6.24** · [Release notes](https://github.com/efebaba123456/grubot/releases/latest) · [Landing page](https://grubot-4pd9x92r94h.qoder.website/)
+**Latest version: v1.6.25** · [Release notes](https://github.com/efebaba123456/grubot/releases/latest) · [Landing page](https://grubot-4pd9x92r94h.qoder.website/)
 
 **GruBot** for Windows is the agent that does the work. Run `GruBot-Setup-<version>.exe` once and GruBot is installed as a normal app: Start menu entry, desktop shortcut, and a line under Settings > Apps so you can change or remove it later. Everything runs on your own PC with [Ollama](https://ollama.com) and the `qwen3.5:9b` model. There is no sign-in and no account: open it and start working. No server, no forced API key, and your chats and files never leave the PC.
 
@@ -8,23 +8,24 @@
 
 | File | Size | What it is |
 |---|---|---|
-| [GruBot-Setup-1.6.24.exe](https://github.com/efebaba123456/grubot/releases/latest/download/GruBot-Setup-1.6.24.exe) | 116 MB | **For Windows** - the installer: chat, voice messages, live voice conversation, real file editing, terminal commands you approve, web search, image reading, live HTML preview. |
+| [GruBot-Setup-1.6.25.exe](https://github.com/efebaba123456/grubot/releases/latest/download/GruBot-Setup-1.6.25.exe) | 116 MB | **For Windows** - the installer: chat, voice messages, live voice conversation, real file editing, terminal commands you approve, web search, image reading, live HTML preview. |
 
 ## First run
 
 1. Install [Ollama](https://ollama.com/download) - GruBot starts it if it is installed and offers to download it if it is not.
-2. Run the setup file, then open **GruBot** from the Start menu. The first launch opens straight into the workspace - no account, no sign-in, nothing to fill in.
-3. It opens as an IDE: chats on the left, the code editor and the terminal/preview dock in the middle, the file explorer on the right. Every pane closes and reopens from the view bar, and the choice is remembered.
+2. Run the setup file, then open **GruBot** from the Start menu. It asks one question: **who is using this PC?** Type a name and you are in - no account, no email, no password, nothing to fill in online.
+3. Then pick a **working folder**. Until a folder is chosen GruBot does not read, write or run anything, and every person on the machine picks their own.
 4. Chats can be renamed, pinned, moved up or deleted from the `...` menu on each row.
 5. The bar under the input picks the answer style: Auto, Thinking or Fast. The microphone records a voice message, and the call button opens a hands-free conversation. The strip above it lists every file the agent touched with +/− counts.
 
 ## Interface
 
-- A full IDE window: the chat on the left, a tabbed code editor with **Ctrl S** to save in the middle, the file explorer on the right, and a dock under the editor holding the terminal and the live HTML preview.
-- Every pane opens and closes from the view bar (Chat, Explorer, Terminal, Preview) and the choice is remembered across restarts.
+- The chat sits in the middle at full width, Antigravity style. Open a file and a tabbed code editor (**Ctrl S** to save) appears beside it with the terminal and live HTML preview in a dock underneath; the file explorer always opens on the far right.
+- Every pane opens and closes from the view bar (Chat, Explorer, Terminal, Preview), every divider drags to a new size, and both choices are remembered across restarts. A fresh install starts with the chat alone.
+- Each person on the PC is a local profile with their own chats and their own working folder. Switch, add or remove people from the name box at the bottom of the sidebar. Everything is stored in `%APPDATA%GruBot`, which the uninstaller leaves alone - delete the app, reinstall it, and each person still finds their own history.
 - Near-black canvas, big bold type, a red accent and a monospace editor font.
 - Two themes: Dark is a warm charcoal with a terracotta accent, Light is a clean white with black controls. Switch them in Settings > Appearance or with the half-moon button.
-- Settings is a wide two-column page: Account, Access, Appearance, Models, Voice and Data on the left, the controls on the right.
+- Settings is a wide two-column page: Access, Appearance, Models, API, Voice and Data on the left, the controls on the right. There is no account page and no sign-in anywhere in the app.
 - The agent has full access to the PC: every path, absolute paths and ".." included, with Full access as the default so commands run without a per-step click.
 - A status bar along the bottom: working folder, files changed, steps and time for the current run, how full the model window is, response mode, model, voice status and how many models are ready.
 - Code blocks carry a language label, line numbers and light syntax colouring for comments, strings, numbers, keywords and calls.
