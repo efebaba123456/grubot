@@ -1,6 +1,6 @@
 # GruAI
 
-**Latest version: v1.6.33** · [Release notes](https://github.com/efebaba123456/grubot/releases/latest) · [Landing page](https://grubot-4pd9x92r94h.qoder.website/)
+**Latest version: v1.6.34** · [Release notes](https://github.com/efebaba123456/grubot/releases/latest) · [Landing page](https://grubot-4pd9x92r94h.qoder.website/)
 
 **GruAI** for Windows is the agent that does the work. Run `GruAI-Setup-<version>.exe` once and GruAI is installed as a normal app: Start menu entry, desktop shortcut, and a line under Settings > Apps so you can change or remove it later. Everything runs on your own PC with [Ollama](https://ollama.com) and the `qwen3.5:9b` model. There is no sign-in and no account: open it and start working. No server, no forced API key, and your chats and files never leave the PC.
 
@@ -8,7 +8,7 @@
 
 | File | Size | What it is |
 |---|---|---|
-| [GruAI-Setup-1.6.33.exe](https://github.com/efebaba123456/grubot/releases/latest/download/GruAI-Setup-1.6.33.exe) | 116 MB | **For Windows** - the installer: chat, voice messages, live voice conversation, real file editing, terminal commands you approve, web search, image reading, live HTML preview. |
+| [GruAI-Setup-1.6.34.exe](https://github.com/efebaba123456/grubot/releases/latest/download/GruAI-Setup-1.6.34.exe) | 116 MB | **For Windows** - the installer: chat, voice messages, live voice conversation, real file editing, terminal commands you approve, web search, image reading, live HTML preview. |
 
 ## First run
 
@@ -20,8 +20,8 @@
 
 ## Interface
 
-- The chat sits in the middle at full width, Antigravity style. Open a file and a tabbed code editor (**Ctrl S** to save) appears beside it with the terminal and live HTML preview in a dock underneath; the file explorer always opens on the far right.
-- Every pane opens and closes from the view bar (Chat, Explorer, Terminal, Preview), every divider drags to a new size, and both choices are remembered across restarts. A fresh install starts with the chat alone.
+- The chat sits in the middle at full width, Antigravity style. Open a file and a tabbed code editor (**Ctrl S** to save) appears beside it with the live HTML preview in a dock underneath; the file explorer always opens on the far right.
+- Every pane opens and closes from the view bar (Chat, Explorer, Preview), the chat, explorer and dock dividers drag to a new size, and the choices are remembered across restarts. The chat list on the left keeps one fixed width. A fresh install starts with the chat alone.
 - Each person on the PC is a local profile with their own chats and their own working folder. Switch, add or remove people from the name box at the bottom of the sidebar. Everything is stored in `%APPDATA%\GruAI`, which the uninstaller leaves alone - delete the app, reinstall it, and each person still finds their own history.
 - Neutral gray canvas like grok.ai - no pure black, no pure white - with big bold type and a monospace editor font.
 - Two themes: Dark is a flat gray (#2c2c2b) with near-white text and white controls, Light is a warm light gray (#e6e5e3) with black controls. Switch them in Settings > Appearance or with the half-moon button.
@@ -31,7 +31,7 @@
 - The agent has full access to the PC: every path, absolute paths and ".." included, with Full access as the default so commands run without a per-step click.
 - A status bar along the bottom: working folder, files changed, steps and time for the current run, how full the model window is, response mode, model, voice status and how many models are ready.
 - Code blocks carry a language label, line numbers and light syntax colouring for comments, strings, numbers, keywords and calls.
-- Terminal calls read like a console: the command is echoed with `$`, a non-zero exit turns the block red, and the header shows the exit code and how long it took.
+- Commands read like a console: the command is echoed with `$`, a non-zero exit turns the block red, and the header shows the exit code and how long it took.
 - Every edit shows a real diff with old and new line numbers, a file name header and collapsed unchanged runs.
 - The sidebar collapses to an icon rail, and the command palette (`Ctrl K`) also finds your chats by name.
 - Voice messages: hold the microphone and talk, the bubble keeps the recording with a waveform, length and playback, and the agent reads the transcript. The recording and the transcript stay on your PC.
