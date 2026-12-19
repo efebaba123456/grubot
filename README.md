@@ -22,7 +22,7 @@
 
 - The chat sits in the middle at full width, Antigravity style. Open a file and a tabbed code editor (**Ctrl S** to save) appears beside it with the terminal and live HTML preview in a dock underneath; the file explorer always opens on the far right.
 - Every pane opens and closes from the view bar (Chat, Explorer, Terminal, Preview), every divider drags to a new size, and both choices are remembered across restarts. A fresh install starts with the chat alone.
-- Each person on the PC is a local profile with their own chats and their own working folder. Switch, add or remove people from the name box at the bottom of the sidebar. Everything is stored in `%APPDATA%GruBot`, which the uninstaller leaves alone - delete the app, reinstall it, and each person still finds their own history.
+- Each person on the PC is a local profile with their own chats and their own working folder. Switch, add or remove people from the name box at the bottom of the sidebar. Everything is stored in `%APPDATA%\GruBot`, which the uninstaller leaves alone - delete the app, reinstall it, and each person still finds their own history.
 - Near-black canvas, big bold type, a red accent and a monospace editor font.
 - Two themes: Dark is a warm charcoal with a terracotta accent, Light is a clean white with black controls. Switch them in Settings > Appearance or with the half-moon button.
 - Settings is a wide two-column page: Access, Appearance, Models, API, Voice and Data on the left, the controls on the right. There is no account page and no sign-in anywhere in the app.
