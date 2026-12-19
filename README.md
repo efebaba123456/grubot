@@ -1,6 +1,6 @@
 # GruAI
 
-**Latest version: v1.6.35** · [Release notes](https://github.com/efebaba123456/grubot/releases/latest) · [Landing page](https://grubot-4pd9x92r94h.qoder.website/)
+**Latest version: v1.6.36** · [Release notes](https://github.com/efebaba123456/grubot/releases/latest) · [Landing page](https://grubot-4pd9x92r94h.qoder.website/)
 
 **GruAI** for Windows is the agent that does the work. Run `GruAI-Setup-<version>.exe` once and GruAI is installed as a normal app: Start menu entry, desktop shortcut, and a line under Settings > Apps so you can change or remove it later. Everything runs on your own PC with [Ollama](https://ollama.com) and the `qwen3.5:9b` model. There is no sign-in and no account: open it and start working. No server, no forced API key, and your chats and files never leave the PC.
 
@@ -8,7 +8,7 @@
 
 | File | Size | What it is |
 |---|---|---|
-| [GruAI-Setup-1.6.35.exe](https://github.com/efebaba123456/grubot/releases/latest/download/GruAI-Setup-1.6.35.exe) | 116 MB | **For Windows** - the installer: chat, voice messages, live voice conversation, real file editing, terminal commands you approve, web search, image reading, live HTML preview. |
+| [GruAI-Setup-1.6.36.exe](https://github.com/efebaba123456/grubot/releases/latest/download/GruAI-Setup-1.6.36.exe) | 116 MB | **For Windows** - the installer: chat, voice messages, live voice conversation, real file editing, terminal commands you approve, web search, image reading, live HTML preview. |
 
 ## First run
 
@@ -24,8 +24,7 @@
 - Every pane opens and closes from the view bar (Chat, Explorer, Preview), the chat, explorer and dock dividers drag to a new size, and the choices are remembered across restarts. The chat list on the left keeps one fixed width. A fresh install starts with the chat alone.
 - Each person on the PC is a local profile with their own chats and their own working folder. Switch, add or remove people from the name box at the bottom of the sidebar. Everything is stored in `%APPDATA%\GruAI`, which the uninstaller leaves alone - delete the app, reinstall it, and each person still finds their own history.
 - Two themes, both Antigravity-flat: Dark is a neutral near-black canvas (#0e0e11) with near-white text and white controls, Light is a clean white (#fbfbfc) with black controls. Switch them in Settings > Appearance or with the half-moon button.
-- GruAI also finds the AI apps **already installed on your PC** - LM Studio, GPT4All, Jan, llama.cpp server, KoboldCpp, text-generation-webui, LocalAI and vLLM - reads the models each one serves and puts them in the same model list, so you can answer with a model you downloaded somewhere else. Nothing is uploaded: those are localhost servers on ports like `127.0.0.1:1234`. If an app has model files but is not running, the list says so instead of guessing.
-- Two more models can be downloaded from inside the app: `muse-glimmer-1.5:30b` (Meta, 19 GB, coding and agents, a 1M-token window) and `gemma4:12b-it-qat` (Google, 7.2 GB, fast on a normal laptop, 256K window).
+- Exactly four models, chosen so one of them fits any PC: `qwen3.5:9b` (7.6 GB, default, images + tools), `gemma4:12b-it-qat` (7.2 GB, fast on a normal laptop, 256K window), `qwen3-coder:30b` (19 GB, best for coding agents) and `muse-glimmer-1.5:30b` (19 GB, Meta, coding + agents, 1M-token window). Settings > Models lists those four and nothing else, with **Use** on the ones already downloaded and **Add** on the rest.
 - One round gauge in the status bar shows how full the model window is: it reads 0% to 100%, turns red and warns once when it fills, then drops back after older turns are folded into a summary.
 - Settings is a wide two-column page: Access, Appearance, Models, Voice and Data on the left, the controls on the right. **Models is one flat list** of what this PC downloaded, with **Use** on the rows that are ready and **Add** on the ones still to download. There is no account page, no sign-in and no API key anywhere in the app.
 - The agent has full access to the PC: every path, absolute paths and ".." included, with Full access as the default so commands run without a per-step click.
