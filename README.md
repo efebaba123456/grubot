@@ -1,19 +1,19 @@
-# GruAI
+# GruBot
 
-**Latest version: v1.6.22** · [Release notes](https://github.com/efebaba123456/vectorai/releases/latest) · [Landing page](https://vectorai-4pd9x92r94h.qoder.website/)
+**Latest version: v1.6.23** · [Release notes](https://github.com/efebaba123456/grubot/releases/latest) · [Landing page](https://vectorai-4pd9x92r94h.qoder.website/)
 
-**GruAI** for Windows is the agent that does the work. Run `VectorAI-Setup-<version>.exe` once and GruAI is installed as a normal app: Start menu entry, desktop shortcut, and a line under Settings > Apps so you can change or remove it later. Everything runs on your own PC with [Ollama](https://ollama.com) and the `qwen3.5:9b` model. Sign-in is an account on this PC: your name, an email and a password kept only as a salted scrypt hash in your own app data. No server, no API key, and your chats and files never leave the PC.
+**GruBot** for Windows is the agent that does the work. Run `GruBot-Setup-<version>.exe` once and GruBot is installed as a normal app: Start menu entry, desktop shortcut, and a line under Settings > Apps so you can change or remove it later. Everything runs on your own PC with [Ollama](https://ollama.com) and the `qwen3.5:9b` model. There is no sign-in and no account: open it and start working. No server, no forced API key, and your chats and files never leave the PC.
 
 ## Download
 
 | File | Size | What it is |
 |---|---|---|
-| [VectorAI-Setup-1.6.22.exe](https://github.com/efebaba123456/vectorai/releases/latest/download/VectorAI-Setup-1.6.22.exe) | 116 MB | **For Windows** - the installer: chat, voice messages, live voice conversation, real file editing, terminal commands you approve, web search, image reading, live HTML preview. |
+| [GruBot-Setup-1.6.23.exe](https://github.com/efebaba123456/grubot/releases/latest/download/GruBot-Setup-1.6.23.exe) | 116 MB | **For Windows** - the installer: chat, voice messages, live voice conversation, real file editing, terminal commands you approve, web search, image reading, live HTML preview. |
 
 ## First run
 
-1. Install [Ollama](https://ollama.com/download) - GruAI starts it if it is installed and offers to download it if it is not.
-2. Run the setup file, then open **GruAI** from the Start menu. The first launch shows the website link, then you create an account with an email and a password, or use **Continue with Google** after pasting your own Google OAuth client ID in Settings > Account. Tick Remember me and you will not have to sign in again.
+1. Install [Ollama](https://ollama.com/download) - GruBot starts it if it is installed and offers to download it if it is not.
+2. Run the setup file, then open **GruBot** from the Start menu. The first launch opens straight into the workspace - no account, no sign-in, nothing to fill in.
 3. It opens as an IDE: chats on the left, the code editor and the terminal/preview dock in the middle, the file explorer on the right. Every pane closes and reopens from the view bar, and the choice is remembered.
 4. Chats can be renamed, pinned, moved up or deleted from the `...` menu on each row.
 5. The bar under the input picks the answer style: Auto, Thinking or Fast. The microphone records a voice message, and the call button opens a hands-free conversation. The strip above it lists every file the agent touched with +/− counts.
