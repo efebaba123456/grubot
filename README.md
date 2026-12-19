@@ -1,6 +1,6 @@
 # GruBot
 
-**Latest version: v1.6.23** · [Release notes](https://github.com/efebaba123456/grubot/releases/latest) · [Landing page](https://vectorai-4pd9x92r94h.qoder.website/)
+**Latest version: v1.6.24** · [Release notes](https://github.com/efebaba123456/grubot/releases/latest) · [Landing page](https://grubot-4pd9x92r94h.qoder.website/)
 
 **GruBot** for Windows is the agent that does the work. Run `GruBot-Setup-<version>.exe` once and GruBot is installed as a normal app: Start menu entry, desktop shortcut, and a line under Settings > Apps so you can change or remove it later. Everything runs on your own PC with [Ollama](https://ollama.com) and the `qwen3.5:9b` model. There is no sign-in and no account: open it and start working. No server, no forced API key, and your chats and files never leave the PC.
 
@@ -8,7 +8,7 @@
 
 | File | Size | What it is |
 |---|---|---|
-| [GruBot-Setup-1.6.23.exe](https://github.com/efebaba123456/grubot/releases/latest/download/GruBot-Setup-1.6.23.exe) | 116 MB | **For Windows** - the installer: chat, voice messages, live voice conversation, real file editing, terminal commands you approve, web search, image reading, live HTML preview. |
+| [GruBot-Setup-1.6.24.exe](https://github.com/efebaba123456/grubot/releases/latest/download/GruBot-Setup-1.6.24.exe) | 116 MB | **For Windows** - the installer: chat, voice messages, live voice conversation, real file editing, terminal commands you approve, web search, image reading, live HTML preview. |
 
 ## First run
 
